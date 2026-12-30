@@ -8,4 +8,4 @@ Windows có thể hiện bảng "Windows protected your PC" vì tệp chưa có 
 
 Cài xong, phần mềm hiện mã máy. Gửi mã đó cho người bán để nhận tệp kích hoạt `.key`, rồi chọn tệp trong phần mềm.
 
-Bản này chạy với xe giả lập, chưa nối xe thật.
+Bản này điều khiển xe giả lập. Với xe thật thì mới xem được trạng thái, chưa lái được.
