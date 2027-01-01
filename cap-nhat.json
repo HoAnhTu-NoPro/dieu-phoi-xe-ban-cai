@@ -1,4 +1,4 @@
 {
-  "noi_dung": "{\"phien_ban\":\"0.9.0\",\"tep\":\"DieuPhoiXe-0.9.0.exe\",\"kich_thuoc\":15131136,\"sha256\":\"f39e7cd6a12143820862086467b1c4ba91a5c5c1f4a48890495a48cba908c68a\",\"ghi_chu\":\"Thêm Báo cáo, cảnh báo qua chuông, Telegram và Zalo, nút gọi xe bằng mã QR, tự sao lưu mỗi ngày, nhật ký thao tác và xem trạng thái xe thật.\"}",
-  "chu_ky": "G97VYtikXLQHrPCTVEFnp5PNgzr0dWaqzuCxnU/cFIyMpjf/jFH7VNZ/Eq7Rn30zZ8ObCCGdo0rfO/5b77T7Dg=="
+  "noi_dung": "{\"phien_ban\":\"0.9.1\",\"tep\":\"DieuPhoiXe-0.9.1.exe\",\"kich_thuoc\":15062528,\"sha256\":\"2a864cd6100c70b48eec534c0f58dbb3b8d1e3e655b2c1f6d6bb734db942eb1e\",\"ghi_chu\":\"Bỏ nhắn qua Telegram và Zalo. Cảnh báo còn chuông trên máy và gửi tới địa chỉ web.\"}",
+  "chu_ky": "SVrk9yv70hlAohfknC8TjFr7jNdFWlwFmd/zYQkJwLT4ZuOs4B07MOcbts/sTZqaFlMat+yyCHmkubuNnVm6Dg=="
 }
